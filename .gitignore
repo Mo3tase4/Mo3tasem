@@ -11,3 +11,6 @@ reels/out/*.wav
 maven/*/silent.mp4
 maven/*/mix.wav
 maven/*/sheet.jpg
+
+# Raw clinic footage used by reels
+reels/public/morevita/
