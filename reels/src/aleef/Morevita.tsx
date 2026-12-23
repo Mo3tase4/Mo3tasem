@@ -106,15 +106,14 @@ export const Morevita: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: C.deep }}>
       {t < END && (
-        <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${shot[4]}% ${shot[5]}%`,
-          filter: pShow ? "blur(5px)" : undefined }}>
+        <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${shot[4]}% ${shot[5]}%` }}>
           <OffthreadVideo src={staticFile("morevita/main.mp4")} muted style={{ width: 1080, height: 1920 }} />
         </AbsoluteFill>
       )}
 
       {/* لقطة المنتج: تقريب على الصناديق وقت ذكر اسمه */}
       <Sequence from={Math.round(CUT[0] * FPS)} durationInFrames={Math.round((CUT[1] - CUT[0]) * FPS)}>
-        <AbsoluteFill style={{ transform: `scale(${interpolate(t, CUT, [1.75, 2.15])})`, transformOrigin: "100% 55%" }}>
+        <AbsoluteFill style={{ transform: `scale(${interpolate(t, CUT, [1, 1.23])})`, transformOrigin: "100% 55%" }}>
           <OffthreadVideo src={staticFile("morevita/cut.mp4")} muted style={{ width: 1080, height: 1920 }} />
         </AbsoluteFill>
       </Sequence>
@@ -147,7 +146,7 @@ export const Morevita: React.FC = () => {
 
       {/* هوك السعر */}
       {pShow && (
-        <AbsoluteFill style={{ backgroundColor: `rgba(0,0,0,${0.5 * pOn})` }}>
+        <AbsoluteFill style={{ backgroundColor: `rgba(0,0,0,${0.58 * pOn})` }}>
           <div style={{ position: "absolute", left: 540 - 900 * ring, top: 700 - 900 * ring, width: 1800 * ring, height: 1800 * ring, borderRadius: "50%",
             border: `${26 * (1 - ring)}px solid ${C.gold}`, opacity: 1 - ring }} />
           <div style={{ position: "absolute", top: 440, left: 0, right: 0, textAlign: "center", opacity: pOn, transform: `scale(${slam * (1 + ramp(t, PR + 0.3, 2.4) * 0.05)})` }}>
