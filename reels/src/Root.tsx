@@ -26,7 +26,7 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={reelCoverDefaults} />
       {/* مركز أليف: ريل الطوارئ (RTL) */}
       <Composition id="AleefEmergency" component={Emergency} durationInFrames={EMERGENCY_TOTAL} fps={30} width={1080} height={1920} />
-      {/* مركز أليف: عرض ملاسة MOREVITA (لقطات حقيقية) */}
+      {/* مركز أليف: عرض ملاصة MOREVITA (لقطات حقيقية) */}
       <Composition id="AleefMorevita" component={Morevita} durationInFrames={MOREVITA_TOTAL} fps={30} width={1080} height={1920} />
       {/* Code scenes for B-roll (codescene.py scaffold / render) */}
       {GEN.map((g) => (

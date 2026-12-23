@@ -1,4 +1,4 @@
-// ريل عرض "ملاسة تسمم الحمل MOREVITA": 120 بدل 180 شيكل. لقطات حقيقية + ترجمة كلمة بكلمة + هوك السعر.
+// ريل عرض "ملاصة تسمم الحمل MOREVITA": 120 بدل 180 شيكل. لقطات حقيقية + ترجمة كلمة بكلمة + هوك السعر.
 // كل التوقيتات بالثواني على الفيديو المقصوص (public/morevita/main.mp4)، مأخوذة من تفريغ الصوت.
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
@@ -40,7 +40,7 @@ const LINES: { to: number; w: W[] }[] = [
   { to: 5.56, w: [["وللوقاية", 4.87]] },
   { to: 6.75, w: [["من", 5.57], ["تسمم", 5.7], ["الحمل", 6.12]] },
   { to: 7.77, w: [["وفّرنا", 6.78], ["لكم", 7.43]] },
-  { to: 9.15, w: [["ملاسة", 7.79], ["تسمم", 8.2], ["الحمل", 8.68]] },
+  { to: 9.15, w: [["ملاصة", 7.79], ["تسمم", 8.2], ["الحمل", 8.68]] },
   { to: 10.95, w: [["الـ 25", 9.2], ["كيلو", 10.15]] },
   { to: 12.03, w: [["والسعر", 11.05], ["حرق", 11.63]] },
   { to: 15.78, w: [["لحّق", 15.02], ["حالك", 15.43]] },
@@ -192,7 +192,7 @@ export const Morevita: React.FC = () => {
         <AbsoluteFill style={{ backgroundColor: C.green, direction: "rtl", alignItems: "center", textAlign: "center" }}>
           <Img src={staticFile("brands/aleef/logo-white.png")} style={{ width: 400, marginTop: 290, opacity: ramp(t, END, 0.2) }} />
           <div style={{ marginTop: 50, opacity: ramp(t, END + 0.12, 0.25), transform: `translateY(${(1 - ramp(t, END + 0.12, 0.35)) * 40}px)` }}>
-            <div style={{ fontFamily: font, fontWeight: 800, fontSize: 62, color: C.white, lineHeight: 1.35 }}>ملاسة تسمم الحمل، 25 كيلو</div>
+            <div style={{ fontFamily: font, fontWeight: 800, fontSize: 62, color: C.white, lineHeight: 1.35 }}>ملاصة تسمم الحمل، 25 كيلو</div>
             <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 28, marginTop: 10 }}>
               <span style={{ fontFamily: font, fontWeight: 900, fontSize: 210, color: C.gold, lineHeight: 1.1 }}>120</span>
               <span style={{ fontFamily: font, fontWeight: 900, fontSize: 84, color: C.gold }}>شيكل</span>
