@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { KIT_FPS, ReelCover, ReelKit, reelCoverDefaults, reelKitDefaults, reelKitMetadata } from "./ReelKit";
 import { GEN } from "./gen/registry";
 import { Morevita, TOTAL as MOREVITA_TOTAL } from "./aleef/Morevita";
+import { Feed, TOTAL as FEED_TOTAL } from "./aleef/Feed";
 import { Emergency, TOTAL as EMERGENCY_TOTAL } from "./aleef/Emergency";
 
 // Created by kit.py new. The kit (src/ReelKit.tsx, src/kit/) is updated by kit.py update; this file is yours.
@@ -28,6 +29,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="AleefEmergency" component={Emergency} durationInFrames={EMERGENCY_TOTAL} fps={30} width={1080} height={1920} />
       {/* مركز أليف: عرض ملاصة MOREVITA (لقطات حقيقية) */}
       <Composition id="AleefMorevita" component={Morevita} durationInFrames={MOREVITA_TOTAL} fps={30} width={1080} height={1920} />
+      {/* مركز أليف: إعلان المكملات العلفية 40 ثانية 4K */}
+      <Composition id="AleefFeed" component={Feed} durationInFrames={FEED_TOTAL} fps={25} width={3840} height={2160} />
       {/* Code scenes for B-roll (codescene.py scaffold / render) */}
       {GEN.map((g) => (
         <Composition key={g.id} id={g.id} component={g.component} durationInFrames={g.durationInFrames} fps={30} width={1080} height={1920} />
